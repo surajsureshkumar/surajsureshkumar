@@ -1,4 +1,4 @@
-## 👋 I'm Suraj! :smiley: 
+## 👋 Yoo! :smiley: 
 It's pronounced as soo-ruh-aj but, you can call me suri. I enjoy doing research, developing software and designing scalable systems. When I am bored I am just bored, not doomscrolling.
  <!--Software developer with interests in cloud computing, distributed systems, and building scalable applications/ systems.-->
 
