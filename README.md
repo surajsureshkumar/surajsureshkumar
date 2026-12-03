@@ -1,4 +1,5 @@
 ## 👋 Yoo! :smiley: 
+Building Software
 <!--It's pronounced as soo-ruh-aj but, you can call me suri. I enjoy doing research, developing software and designing scalable systems. When I am bored I am just bored, not doomscrolling.
  <!--Software developer with interests in cloud computing, distributed systems, and building scalable applications/ systems.
 
@@ -33,7 +34,7 @@ Currently open to full-stack and backend engineering roles, in-person, remote, o
 - Computer Networks Projects
 ## :video_game: Game On
 -->
-Thanks for stopping by! Stay happy, life's better that way!
+<!--Thanks for stopping by! Stay happy, life's better that way!-->
 
 
 <!--
