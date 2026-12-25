@@ -8,7 +8,7 @@ I have built critical multi-tenant features, web applications, data pipelines, t
 🔗 [LinkedIn](https://linkedin.com/in/surajsureshkumar) -->
 
 Currently open to full-stack and backend engineering roles, in-person, remote, or hybrid.
-Portfolio(https://www.surajsureshkumar.com)
+Portfolio: https://www.surajsureshkumar.com
 <!--
 ## 🚀 Technologies
 - Java, Spring Boot, JUnit, Hibernate, Thymeleaf, Maven
